@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tinycrops.github.io/no-heat-help/sitemap.xml
